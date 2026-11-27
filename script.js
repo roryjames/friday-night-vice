@@ -1,6 +1,11 @@
 const spotlight = document.querySelector('.spotlight');
 const hero = document.querySelector('.hero-card');
 const slides = Array.from(document.querySelectorAll('.gallery-image'));
+const yearNode = document.querySelector('#year');
+
+if (yearNode) {
+  yearNode.textContent = String(new Date().getFullYear());
+}
 
 window.addEventListener('pointermove', (event) => {
   const x = (event.clientX / window.innerWidth) * 100;
